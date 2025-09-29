@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Financial Management system</title>
+    <link rel="shortcut icon" href="images.png" type="image/x-icon">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        header img{
+            height:120px;
+        }
+        * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .container {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      width: 90%;
+      max-width: 420px;
+      justify-self: center;
+      margin-top:20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .sub {
+      width: 100%;
+      background-color: #20b2aa;
+      color: white;
+      border: none;
+      font-size: 18px;
+      padding: 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .sub:hover {
+      background-color: #199a90;
+    }
+
+    h3 {
+      text-align: center;
+      margin-top: 20px;
+      font-weight: normal;
+    }
+
+    h3 a {
+      color: #20b2aa;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .or-divider {
+      text-align: center;
+      margin: 20px 0;
+      color: #666;
+    }
+
+    .social-btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      margin: 10px 0;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      color: white;
+      transition: background 0.3s ease;
+    }
+
+    .google {
+      background-color: #db4437;
+    }
+    .twitter {
+      background-color: #1da1f2;
+    }
+
+    .google:hover {
+      background-color: #c33d2f;
+    }
+    .twitter:hover {
+      background-color: #0d95e8;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 20px;
+      }
+
+      input, select, .sub, .social-btn {
+        font-size: 14px;
+        padding: 10px;
+      }
+    } 
+    footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: absolute;
+            width: 100%;
+            bottom: 0;
+        }
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="images.png" alt="" srcset="">
+        <h1>Financial Management system</h1>
+    </header>
+    <div class="container">
+        <h2>Login to Your Account</h2>
+        <form action="login.php" method="post">
+          <input type="text" name="username" placeholder="Username" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="password" name="password" placeholder="Password" required>
+          <select name="gender" required>
+            <option value="">Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+          <input type="submit" value="Login" class="sub">
+        </form>
+    
+        <h3>No account? <a href="signup.html">Create one</a></h3>
+    
+        <div class="or-divider"><u>Or</u></div>
+    
+        <a href="https://accounts.google.com" class="social-btn google">Continue with Google</a>
+        <a href="https://x.com" class="social-btn twitter">Continue with Twitter</a>
+      </div>
+      <footer>
+        <p>&copy; 2025 Financial Management System. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
